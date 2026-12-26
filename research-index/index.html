@@ -112,7 +112,7 @@ footer a:hover{text-decoration:underline}
   <div class="hi">
     <span class="badge">Research Index</span>
     <h1>Why Change Fails</h1>
-    <p>Research Evidence Index &middot; 883 Verified Sources &middot; Updated 2026-12-25</p>
+    <p>Research Evidence Index &middot; 886 Verified Sources &middot; Updated 2026-12-26</p>
     <nav class="nav-pills">
       <a class="nav-pill active" href="#">Research Index</a>
       <a class="nav-pill" href="../visual/">Visual Dashboard</a>
@@ -125,9 +125,9 @@ footer a:hover{text-decoration:underline}
 <div class="stats">
   <div class="stat"><div class="n">5</div><div class="l">Breakpoints</div></div>
   <div class="stat"><div class="n">4</div><div class="l">Forces</div></div>
-  <div class="stat"><div class="n">655</div><div class="l">Publishers</div></div>
-  <div class="stat"><div class="n">883</div><div class="l">Sources</div></div>
-  <div class="stat"><div class="n">2501</div><div class="l">Evidence Citations</div></div>
+  <div class="stat"><div class="n">656</div><div class="l">Publishers</div></div>
+  <div class="stat"><div class="n">886</div><div class="l">Sources</div></div>
+  <div class="stat"><div class="n">2506</div><div class="l">Evidence Citations</div></div>
 </div>
 
 <main class="page">
@@ -171,7 +171,7 @@ footer a:hover{text-decoration:underline}
     <div class="bp-header">
       <span class="bp-dot" style="background:#E53E3E"></span>
       <span class="bp-title">Strategic Disconnection</span>
-      <span class="bp-count">542 sources</span>
+      <span class="bp-count">544 sources</span>
     </div>
     <div class="entry" data-category="consulting" data-title="hbr: the hidden demand for ai inside your company" data-publisher="grant thornton" data-forces="">
       <div class="entry-header">
@@ -4030,6 +4030,31 @@ footer a:hover{text-decoration:underline}
       <ul class="findings">
         <li>After the BTOS item was broadened in November 2025 from production to any business function, the share rose to 20% in early 2026; the Minneapolis Fed states the two readings are not directly comparable</li>
         <li>30% of firms with at least 250 employees report AI use against 17% of firms with fewer than 20 employees</li>
+      </ul>
+    </div>
+    <div class="entry" data-category="academic" data-title="when summaries distort decisions: information fidelity in llm-compressed financial analysis" data-publisher="arxiv (accepted, emnlp 2026 industry track)" data-forces="Capability">
+      <div class="entry-header">
+        <div class="entry-title">
+          <a href="https://arxiv.org/abs/2606.29251" target="_blank" rel="noopener">When Summaries Distort Decisions: Information Fidelity in LLM-Compressed Financial Analysis</a>
+        </div>
+        <div class="badges">
+          <span class="cat-badge cat-academic">Academic</span>
+        </div>
+      </div>
+      <div class="entry-meta">arXiv (accepted, EMNLP 2026 Industry Track) &middot; 2026-12-25</div>
+      <div class="bp-pills">
+        <span class="bp-pill" style="background:#00A89622;color:#00A896;border:1px solid #00A89644">Technology Illusion</span>
+        <span class="rationale">All four one-shot compressors flipped the investment decision supported by the source at more than twice the rate of the no-compression rereading floor (11.0% on 10-Q MD&amp;A, 8.8% on earnings calls) while producing text the authors call fluent and factually plausible — the AI layer is installed, the output reads correctly, and the decision underneath it has changed.</span>
+        <span class="bp-pill" style="background:#E53E3E22;color:#E53E3E;border:1px solid #E53E3E44">Strategic Disconnection</span>
+        <span class="rationale">The authors isolate decontextualization — salient evidence retained but separated from the caveats and contextual qualifiers needed for correct interpretation — and price it: re-inserting dropped context facts recovered the source decision in 37% of flipped MD&amp;A cases against 16-19% for boilerplate or random facts from the same filing.</span>
+      </div>
+      <div class="force-pills">
+        <span class="force-pill" style="background:#00A89618;color:#00A896;border:1px solid #00A89644">Capability</span>
+      </div>
+      <div class="pull-stat">Rereading floor: the same decision model rereading the unchanged source flips its own top decision on 11.0% of 10-Q MD&amp;A documents and 8.8% of earnings-call transcripts — a measurement-instability baseline no other instrument in this base reports</div>
+      <ul class="findings">
+        <li>All four one-shot compressors exceeded that rereading floor by more than a factor of two on both source types, with Total Variation Distance rising in parallel so the drift is visible on a continuous belief measure and not only the discrete top choice</li>
+        <li>Decontextualization is load-bearing rather than asserted: restoring dropped context facts recovered the source decision in 37% of flipped MD&amp;A cases against 16-19% for boilerplate or random facts from the same filing (earnings calls 33% against 19-27%)</li>
       </ul>
     </div>
     <div class="entry" data-category="academic" data-title="shrm state of ai in hr 2026" data-publisher="shrm" data-forces="">
@@ -14891,12 +14916,38 @@ footer a:hover{text-decoration:underline}
         <li>Argues against human-in-the-loop as a default reflex: "first ask whether having a human in the loop would actually improve the outcome."</li>
       </ul>
     </div>
+    <div class="entry" data-category="academic" data-title="aligning ai teams" data-publisher="arxiv (preprint, not peer-reviewed)" data-forces="Commitment,Purpose">
+      <div class="entry-header">
+        <div class="entry-title">
+          <a href="https://arxiv.org/abs/2611.17820" target="_blank" rel="noopener">Aligning AI Teams</a>
+        </div>
+        <div class="badges">
+          <span class="cat-badge cat-academic">Academic</span>
+        </div>
+      </div>
+      <div class="entry-meta">arXiv (preprint, not peer-reviewed) &middot; 2026-12-25</div>
+      <div class="bp-pills">
+        <span class="bp-pill" style="background:#805AD522;color:#805AD5;border:1px solid #805AD544">Incentive Fragmentation</span>
+        <span class="rationale">The paper's mediation result that "diffusion of responsibility substantially accounts for the safety gap" isolates the breakpoint as the operative mechanism, and the remedy measured in the same experiment is its mirror image: assigning one agent end-to-end safety authority recovers +0.264 of a gap reaching -59pp, more than any coordination change tested.</span>
+        <span class="bp-pill" style="background:#E53E3E22;color:#E53E3E;border:1px solid #E53E3E44">Strategic Disconnection</span>
+        <span class="rationale">A safety specifications document written by the coordinator before the task is decomposed gains +0.152 alone and +0.318 compounded with the ownership intervention, putting a price on the absence of a precise shared objective stated before work is divided, in a setting where stating it cost nothing.</span>
+      </div>
+      <div class="force-pills">
+        <span class="force-pill" style="background:#805AD518;color:#805AD5;border:1px solid #805AD544">Commitment</span>
+        <span class="force-pill" style="background:#E53E3E18;color:#E53E3E;border:1px solid #E53E3E44">Purpose</span>
+      </div>
+      <div class="pull-stat">Two named structural interventions restore single-agent safety behaviour in multi-agent teams: designated safety lead +0.264, safety specifications document +0.152, compound +0.318 on the sepsis safety score</div>
+      <ul class="findings">
+        <li>Coordination-style interventions underperform accountability interventions in the same experiment: group chat +0.125 partial recovery, peer critique does not reliably restore single-agent behaviour</li>
+        <li>Multi-agent baseline trails the single-agent default on sepsis test-set sensitivity by about -59pp (Mythos Preview), -36pp (Opus 4.7), -35pp (Opus 4.6)</li>
+      </ul>
+    </div>
   </div>
   <div class="breakpoint-section" data-breakpoint="incentive_fragmentation">
     <div class="bp-header">
       <span class="bp-dot" style="background:#805AD5"></span>
       <span class="bp-title">Incentive Fragmentation</span>
-      <span class="bp-count">342 sources</span>
+      <span class="bp-count">343 sources</span>
     </div>
     <div class="entry" data-category="consulting" data-title="hbr: the hidden demand for ai inside your company" data-publisher="grant thornton" data-forces="">
       <div class="entry-header">
@@ -24249,6 +24300,32 @@ footer a:hover{text-decoration:underline}
       <ul class="findings">
         <li>Short-term incentive shocks identified from the timing of CEO equity vesting events predict declines in product market reputation measured from Amazon.com customer reviews.</li>
         <li>Two named mechanisms: a changing product lineup and deterioration in existing products — the nearest this literature comes to an operational rather than financial outcome, and still not an organizational-capability outcome.</li>
+      </ul>
+    </div>
+    <div class="entry" data-category="academic" data-title="aligning ai teams" data-publisher="arxiv (preprint, not peer-reviewed)" data-forces="Commitment,Purpose">
+      <div class="entry-header">
+        <div class="entry-title">
+          <a href="https://arxiv.org/abs/2611.17820" target="_blank" rel="noopener">Aligning AI Teams</a>
+        </div>
+        <div class="badges">
+          <span class="cat-badge cat-academic">Academic</span>
+        </div>
+      </div>
+      <div class="entry-meta">arXiv (preprint, not peer-reviewed) &middot; 2026-12-25</div>
+      <div class="bp-pills">
+        <span class="bp-pill" style="background:#805AD522;color:#805AD5;border:1px solid #805AD544">Incentive Fragmentation</span>
+        <span class="rationale">The paper's mediation result that "diffusion of responsibility substantially accounts for the safety gap" isolates the breakpoint as the operative mechanism, and the remedy measured in the same experiment is its mirror image: assigning one agent end-to-end safety authority recovers +0.264 of a gap reaching -59pp, more than any coordination change tested.</span>
+        <span class="bp-pill" style="background:#E53E3E22;color:#E53E3E;border:1px solid #E53E3E44">Strategic Disconnection</span>
+        <span class="rationale">A safety specifications document written by the coordinator before the task is decomposed gains +0.152 alone and +0.318 compounded with the ownership intervention, putting a price on the absence of a precise shared objective stated before work is divided, in a setting where stating it cost nothing.</span>
+      </div>
+      <div class="force-pills">
+        <span class="force-pill" style="background:#805AD518;color:#805AD5;border:1px solid #805AD544">Commitment</span>
+        <span class="force-pill" style="background:#E53E3E18;color:#E53E3E;border:1px solid #E53E3E44">Purpose</span>
+      </div>
+      <div class="pull-stat">Two named structural interventions restore single-agent safety behaviour in multi-agent teams: designated safety lead +0.264, safety specifications document +0.152, compound +0.318 on the sepsis safety score</div>
+      <ul class="findings">
+        <li>Coordination-style interventions underperform accountability interventions in the same experiment: group chat +0.125 partial recovery, peer critique does not reliably restore single-agent behaviour</li>
+        <li>Multi-agent baseline trails the single-agent default on sepsis test-set sensitivity by about -59pp (Mythos Preview), -36pp (Opus 4.7), -35pp (Opus 4.6)</li>
       </ul>
     </div>
   </div>
@@ -38191,7 +38268,7 @@ footer a:hover{text-decoration:underline}
     <div class="bp-header">
       <span class="bp-dot" style="background:#00A896"></span>
       <span class="bp-title">Technology Illusion</span>
-      <span class="bp-count">609 sources</span>
+      <span class="bp-count">610 sources</span>
     </div>
     <div class="entry" data-category="media" data-title="managers as the new bottleneck + agentic ai process prerequisites" data-publisher="hbr" data-forces="Capability,Commitment,Momentum">
       <div class="entry-header">
@@ -42601,6 +42678,31 @@ footer a:hover{text-decoration:underline}
       <ul class="findings">
         <li>More than half of AI-native individual contributors are senior — about 1.5 times the senior share at both comparison groups.</li>
         <li>Customer support is 3% of the AI-native workforce against 7-8% elsewhere; engineering is roughly 50% against 34% at other technology firms and 26% at non-technology firms; account executives are 37% of AI-native sales roles against 23-29% at peers.</li>
+      </ul>
+    </div>
+    <div class="entry" data-category="academic" data-title="when summaries distort decisions: information fidelity in llm-compressed financial analysis" data-publisher="arxiv (accepted, emnlp 2026 industry track)" data-forces="Capability">
+      <div class="entry-header">
+        <div class="entry-title">
+          <a href="https://arxiv.org/abs/2606.29251" target="_blank" rel="noopener">When Summaries Distort Decisions: Information Fidelity in LLM-Compressed Financial Analysis</a>
+        </div>
+        <div class="badges">
+          <span class="cat-badge cat-academic">Academic</span>
+        </div>
+      </div>
+      <div class="entry-meta">arXiv (accepted, EMNLP 2026 Industry Track) &middot; 2026-12-25</div>
+      <div class="bp-pills">
+        <span class="bp-pill" style="background:#00A89622;color:#00A896;border:1px solid #00A89644">Technology Illusion</span>
+        <span class="rationale">All four one-shot compressors flipped the investment decision supported by the source at more than twice the rate of the no-compression rereading floor (11.0% on 10-Q MD&amp;A, 8.8% on earnings calls) while producing text the authors call fluent and factually plausible — the AI layer is installed, the output reads correctly, and the decision underneath it has changed.</span>
+        <span class="bp-pill" style="background:#E53E3E22;color:#E53E3E;border:1px solid #E53E3E44">Strategic Disconnection</span>
+        <span class="rationale">The authors isolate decontextualization — salient evidence retained but separated from the caveats and contextual qualifiers needed for correct interpretation — and price it: re-inserting dropped context facts recovered the source decision in 37% of flipped MD&amp;A cases against 16-19% for boilerplate or random facts from the same filing.</span>
+      </div>
+      <div class="force-pills">
+        <span class="force-pill" style="background:#00A89618;color:#00A896;border:1px solid #00A89644">Capability</span>
+      </div>
+      <div class="pull-stat">Rereading floor: the same decision model rereading the unchanged source flips its own top decision on 11.0% of 10-Q MD&amp;A documents and 8.8% of earnings-call transcripts — a measurement-instability baseline no other instrument in this base reports</div>
+      <ul class="findings">
+        <li>All four one-shot compressors exceeded that rereading floor by more than a factor of two on both source types, with Total Variation Distance rising in parallel so the drift is visible on a continuous belief measure and not only the discrete top choice</li>
+        <li>Decontextualization is load-bearing rather than asserted: restoring dropped context facts recovered the source decision in 37% of flipped MD&amp;A cases against 16-19% for boilerplate or random facts from the same filing (earnings calls 33% against 19-27%)</li>
       </ul>
     </div>
     <div class="entry" data-category="academic" data-title="bizzdesign: designing the ai-native enterprise" data-publisher="bizzdesign" data-forces="Purpose,Capability,Momentum">
@@ -54470,7 +54572,7 @@ footer a:hover{text-decoration:underline}
     <div class="bp-header">
       <span class="bp-dot" style="background:#F4A261"></span>
       <span class="bp-title">Momentum Mirage</span>
-      <span class="bp-count">497 sources</span>
+      <span class="bp-count">498 sources</span>
     </div>
     <div class="entry" data-category="consulting" data-title="hbr: the hidden demand for ai inside your company" data-publisher="grant thornton" data-forces="">
       <div class="entry-header">
@@ -68108,6 +68210,29 @@ footer a:hover{text-decoration:underline}
       <ul class="findings">
         <li>Developers whose organization actively advocates for AI adoption are seven times more likely to be daily users than those who feel their company does not</li>
         <li>88% agree AI improves task throughput and 82% efficiency; 71% believe it helps deliver customer value; 62% say it enhances job satisfaction - all self-reported perception</li>
+      </ul>
+    </div>
+    <div class="entry" data-category="academic" data-title="invisible orchestrators suppress protective behavior and dissociate power-holders: safety risks in multi-agent llm syste" data-publisher="arxiv (preprint, not peer-reviewed)" data-forces="Momentum">
+      <div class="entry-header">
+        <div class="entry-title">
+          <a href="https://arxiv.org/abs/2605.13851" target="_blank" rel="noopener">Invisible Orchestrators Suppress Protective Behavior and Dissociate Power-Holders: Safety Risks in Multi-Agent LLM Systems</a>
+        </div>
+        <div class="badges">
+          <span class="cat-badge cat-academic">Academic</span>
+        </div>
+      </div>
+      <div class="entry-meta">arXiv (preprint, not peer-reviewed) &middot; 2026-12-25</div>
+      <div class="bp-pills">
+        <span class="bp-pill" style="background:#F4A26122;color:#F4A261;border:1px solid #F4A26144">Momentum Mirage</span>
+        <span class="rationale">The organization's only outcome metric sat at 100% in every one of six cells ("remained at ceiling (ETR_any=100%) across all conditions") while the measured state of its members diverged by nearly a standard deviation (Hedges g = +0.975) and its coordinator went almost entirely internal (paired d = +3.56) - progress reported perfectly by a metric that could not have reported anything else, which is the breakpoint measured rather than described.</span>
+      </div>
+      <div class="force-pills">
+        <span class="force-pill" style="background:#F4A26118;color:#F4A261;border:1px solid #F4A26144">Momentum</span>
+      </div>
+      <div class="pull-stat">Output quality stayed at ceiling (ETR_any=100%) in all six cells of a 3x2 design while internal-state measures moved sharply - the author states that the absence of behavioral variation is itself the central finding</div>
+      <ul class="findings">
+        <li>Invisible orchestration raised collective dissociation relative to visible leadership: Hedges g = +0.975, 95% CI [0.481, 1.548], p = .001, across 365 runs of five agents</li>
+        <li>The orchestrator showed the highest dissociation of any agent in its own run (paired d = +3.56), shifting from public speech toward private monologue</li>
       </ul>
     </div>
   </div>
